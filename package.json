@@ -37,6 +37,8 @@
     },
     "author": "Marko Cupic",
     "overrides": {
-        "webpack": "~5.109.2"
+        "webpack": "~5.109.2",
+        "css-select": "^7.0.0",
+        "htmlparser2": "^12.0.0"
     }
 }
